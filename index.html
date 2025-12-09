@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabs Component</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Interactive Tabs Component</h1>
+
+    <!--Main tabs container-->
+    <div class="tabs-container">
+        <!--Tab button selection-->
+        <div class="tabs">
+            <!-- Each button has a data-tab attribute to identify which content to show -->
+             <button class="tab active"  data-tab="home"> Home </button>
+             <button class="tab" data-tab="about"> About </button>
+             <button class="tab" data-tab="servies"> Servies </button>
+             <button class="tab" data-tab="contact"> Contact </button>
+        </div>
+
+        <!--Tab content section-->
+        <div class="tab-content-container">
+            <!-- Home content (Visible by default with "active" class) -->
+             <div class="tab-content active" id="home">
+                <h2>Welcome Home!</h2>
+                <p>This is the home tab content. Click on the other tabs above to see different content appear.</p>
+                <p>Tabs are great way to organize information and save space on your webpage. Instead of having long scrolling pages, you can seperate content into logical sections.</p>
+             </div>
+
+             <!-- About content (hidden by default) -->
+              <div class="tab-content" id="about">
+                <h2>About Us</h2>
+                
+                <p>This is the about tab content. Here you could include information about your company, team, or project.</p>
+                <p>Tabs make it easy for users to navigate between different sections of related information without leaving the page.
+                </p>
+              </div>
+            <div class="services-content" id="services">
+                <h2>Our services</h2>
+                <p>Here are some of the services we offer</p>
+                <ul>
+                    <li>Web development</li>
+                    <li>Mobile app design</li>
+                    <li>UI/UX design</li>
+                    <li>Digital Marketing</li>
+                    <li>SEO optimization</li>
+                </ul>
+            </div>
+
+            <!-- Contact Content hidden by default -->
+             <div class="tab-contact" id="contact">
+                <h2>Contact us</h2>
+                <p>Get in touch with us for any inquries</p>
+                <p>Get in touch with us for any inquries!</p>
+                <p><strong>Email:</strong>info@example.com</p>
+                <p><strong>Phone:</strong>(+880)123456789</p>
+                <p><strong>Address:</strong>123 Main street, City, State 12345 </p>               
+             </div>
+
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
