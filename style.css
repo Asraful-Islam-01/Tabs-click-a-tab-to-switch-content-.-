@@ -57,4 +57,51 @@ h1 {
     position: absolute;
     bottom: -3px;
     left: 0px ;
+    right: 0px;
+    height: 3px;
+    background-color: #0066cc;
+}
+
+/* Container for all tab content panels */
+.tab-content-container {
+    padding: 30px;
+}
+
+/* Individual content panel styling */
+.tab-content {
+    display: none; /* Hide all content by default */
+    animation: fadeIn 0.5s; /* Fade in animation when shown */
+}
+
+/* Active content panel is visible */
+.tab-content.active {
+    display: block;
+}
+
+/* Fade in animation for content */
+@keyframes fadeIn {
+    form {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Content Styling */
+.tab-content h2 {
+    margin-top: 0;
+    color: #0066cc;
+}
+
+.tab-content p {
+    line-height: 1.6;
+    color: #555;
+}
+
+.tab-content ul {
+    line-height: 1.8;
+    color: #555;
 }
