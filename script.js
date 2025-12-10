@@ -15,5 +15,12 @@ tabs.forEach(tab => {
 
         // 3. Add "active" class to the clicked tab (Highlight it)
         tab.classList.add('active');
-    })
-})
+
+        // 4. Get the data tab attribute value from the clicked tab
+        // This tells us which content panel to show
+        const targetTab = tab.getAttribute('data-tab');
+
+        // Find the content panel with matching id and add 'active' class (show it)
+        document.getElementById(targetTab).classList.add('active');
+    });
+});
